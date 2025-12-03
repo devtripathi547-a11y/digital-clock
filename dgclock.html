@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+            /* text-align: center; */
+            /* color: white; */
+        }
+
+        #container {
+            width: 500px;
+            /* height: 300px; */
+            background-image: linear-gradient(to left , black,skyblue);
+            border: 5px solid;
+            border-radius: 50px;
+            font-size: 100px;
+            text-align: center;
+            margin-bottom: 30px;
+            
+
+
+
+
+
+        }
+        .time{
+            background-color: rgb(192, 109, 36);
+            color: white;
+            justify-items: center;
+            width: 700px;
+            /* background-color: black; */
+            border-radius: 15px;
+            /* margin-bottom: 30px; */
+        }
+        body{
+            justify-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class = "time">
+        <h1>Digital Clock</h1>
+        <div id="container">
+
+        </div>
+    </div>
+    <script>
+        // document.getElementById("container");
+        function dgclock() {
+            const now = new Date();
+            const time = now.toLocaleTimeString();
+            document.getElementById("container").innerHTML = `${time}`;
+
+        }
+
+        dgclock();
+    </script>
+</body>
+
+</html>
